@@ -30,6 +30,17 @@ npx tsc --noEmit
 npx tsc --noEmit path/to/file.ts
 ```
 
+## Use `tsx` While Learning (Fast & No `.js` Files) (If Needed)
+
+Install `tsx` as a development dependency to run `.ts` files in memory without creating `.js` files or modifying `tsconfig.json`:
+
+```bash
+npm install -D tsx
+npx tsx fileName.ts
+```
+
+- Solves the issue where Node strip-only TypeScript rejects constructor parameter properties
+
 ### Keyboard Shortcuts (VS Code — macOS)
 
 Add the following shortcut to **Keyboard Shortcuts (JSON)** (`Preferences: Open Keyboard Shortcuts (JSON)` via `Cmd + Shift + P`) to run the currently open `.ts` file with `Cmd + R`:
