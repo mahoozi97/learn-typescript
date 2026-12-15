@@ -67,6 +67,28 @@ Add the following shortcut to **Keyboard Shortcuts (JSON)** (`Preferences: Open 
       ]
     },
     "when": "editorTextFocus && editorLangId == 'typescript'"
+  },
+
+  {
+    "key": "shift+cmd+r",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        {
+          "command": "workbench.action.terminal.focus"
+        },
+        {
+          "command": "workbench.action.terminal.sendSequence",
+          "args": {
+            "text": "npx tsx '${relativeFile}'\u000D"
+          }
+        },
+        {
+          "command": "workbench.action.focusActiveEditorGroup"
+        }
+      ]
+    },
+    "when": "editorTextFocus && editorLangId == 'typescript'"
   }
 ]
 ```
